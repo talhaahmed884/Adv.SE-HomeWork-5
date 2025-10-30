@@ -86,4 +86,8 @@ public class CharacterPropertyFactory {
         }
         return properties.get(sizeProperty.toString());
     }
+
+    protected void resetFactory() {
+        properties.clear();
+    }
 }
