@@ -26,7 +26,7 @@ public class SongServiceServer implements SongService {
     public Song searchById(Integer songID) {
         this.processingDelay();
         for (Song song : songsDB) {
-            if (Objects.equals(song.id(), songID)) {
+            if (Objects.equals(song.getId(), songID)) {
                 return song;
             }
         }
@@ -39,7 +39,7 @@ public class SongServiceServer implements SongService {
         ArrayList<Song> songs = new ArrayList<>();
 
         for (Song song : songsDB) {
-            if (song.title().toLowerCase().contains(title.toLowerCase())) {
+            if (song.getTitle().toLowerCase().contains(title.toLowerCase())) {
                 songs.add(song);
             }
         }
@@ -52,7 +52,7 @@ public class SongServiceServer implements SongService {
         ArrayList<Song> songs = new ArrayList<>();
 
         for (Song song : songsDB) {
-            if (song.album().toLowerCase().contains(album.toLowerCase())) {
+            if (song.getAlbum().toLowerCase().contains(album.toLowerCase())) {
                 songs.add(song);
             }
         }
