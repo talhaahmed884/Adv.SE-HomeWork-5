@@ -66,4 +66,12 @@ public class SongServiceServer implements SongService {
             throw new RuntimeException("Failed to process the request. Error: " + e.getMessage());
         }
     }
+
+    protected List<Song> getSongsDB() {
+        return songsDB;
+    }
+
+    protected void resetSongsDB() {
+        songsDB.clear();
+    }
 }
